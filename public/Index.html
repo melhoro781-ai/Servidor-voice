@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#1b1b1b">
+  <link rel="manifest" href="manifest.json">
+  <title>Voz Minecraft</title>
+  <style>
+    body { font-family: sans-serif; background: #1b1b1b; color: #fff; text-align: center; padding: 24px; }
+    input, button { font-size: 18px; padding: 12px; margin: 8px; border-radius: 8px; border: 0; }
+    button { background: #4caf50; color: #fff; }
+    #status { margin-top: 16px; }
+    #lista { list-style: none; padding: 0; }
+  </style>
+</head>
+<body>
+  <h1>Voz Minecraft</h1>
+  <div id="entrada">
+    <p>Digite seu nome exatamente como no jogo:</p>
+    <input id="nome" placeholder="Seu nome no jogo">
+    <br>
+    <button id="botao">Entrar</button>
+  </div>
+  <p id="status"></p>
+  <ul id="lista"></ul>
+  <script src="app.js"></script>
+</body>
+</html>
